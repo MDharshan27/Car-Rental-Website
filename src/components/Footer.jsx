@@ -63,7 +63,7 @@ export default function Footer() {
 
       {/* Bottom Section */}
       <div className="max-w-7xl mx-auto mt-6 flex flex-col md:flex-row justify-between items-center text-xs text-gray-400 space-y-4 md:space-y-0">
-        <p>© 2025 HustleMind Co.</p>
+        <p>© 2025 XENO Solutions</p>
 
         <div className="flex space-x-6">
           <a href="#" className="hover:text-white">
